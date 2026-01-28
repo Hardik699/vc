@@ -1,0 +1,8 @@
+rawMaterialCode,rawMaterialName,vendorName,quantity,unitName,price
+RM00001,,ABC Supplies,50,kg,450.50
+RM00001,,XYZ Manufacturing,100,kg,425.00
+,Sugar,ABC Supplies,25,kg,520.00
+,Wheat Flour,Global Traders,20,kg,510.50
+RM00003,,Tech Solutions,1,kg,750.00
+,Salt,Star Imports,500,kg,35.00
+RM00005,,ABC Supplies,10,kg,250.75
